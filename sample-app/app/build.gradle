@@ -1,7 +1,7 @@
 apply plugin: 'com.android.application'
 
-def sdkVersion = '24.0.0'
-def versionCodeNumber = 2400
+def sdkVersion = '24.1.0'
+def versionCodeNumber = 2410
 
 android {
     namespace 'com.onfido.android.app.sample'

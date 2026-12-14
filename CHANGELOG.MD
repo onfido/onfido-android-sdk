@@ -7,6 +7,19 @@ and the SDK adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html)
 
 **Note**: When any of the string translations change, it will result in a MINOR version change. As a result, you are responsible for ensuring the correct layout if you are using custom translations. You can find more documentation on language localization [here](https://documentation.onfido.com/sdk/android/#language-localization)
 
+## [24.1.0] - 2026-12-14
+
+### Added
+
+- Added support for the Request Compliance Consent Studio task
+
+### Fixed
+
+- Fixed a crash (`NullPointerException`) on the document, selfie and video capture screens when the toolbar updated before the camera was ready
+- Fixed the NIDAS face liveness step failing with "Permission denied" because the WebView refused camera access to the liveness page
+- Fixed hosted web modules failing with a "Cannot read properties of null (reading 'getItem')" error because DOM storage (`localStorage`) was not enabled in the WebView
+- Fixed Liveness video recordings with no audio by checking microphone availability, active calls and audio focus before and during recording, and showing an error when the microphone is silenced
+
 ## [24.0.0] - 2026-11-17
 
 ### Added
