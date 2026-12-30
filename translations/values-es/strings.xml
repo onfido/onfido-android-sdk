@@ -8,12 +8,12 @@
 	<string name="onfido_doc_capture_prompt_button_paper">Documento de papel</string>
 	<string name="onfido_doc_capture_prompt_button_card">Tarjeta plástica</string>
 	<string name="onfido_doc_capture_prompt_title_license">¿Qué clase de licencia posee?</string>
-    <string name="onfido_doc_capture_prompt_title_id">Que tipo de carnet tiene?</string>
-    <string name="onfido_doc_capture_detail_folded_doc_front">Asegúrese que su documento este completamente abierto (debe incluir su foto)</string>
-    <string name="onfido_doc_capture_detail_folded_doc_back">Asegúrese que su documento este completamente abierto, incluyendo el lado posterior</string>
+    <string name="onfido_doc_capture_prompt_title_id">¿Qué tipo de carnet tiene?</string>
+    <string name="onfido_doc_capture_detail_folded_doc_front">Coloque su documento abierto sobre una superficie plana e incluya todas las páginas interiores (deben incluir su foto)</string>
+    <string name="onfido_doc_capture_detail_folded_doc_back">Coloque su documento abierto sobre una superficie plana e incluya todas las páginas exteriores</string>
 
     <!-- Document Confirmation -->
-	<string name="onfido_doc_confirmation_body_folded_doc">Asegúrese que su documento este completamente abierto y su que su foto sea clara</string>
+	<string name="onfido_doc_confirmation_body_folded_doc">Asegúrese de que su documento esté completamente desplegado y de que la foto sea nítida</string>
 
     <!-- General -->
     <string name="onfido_outro_title">Gracias</string>
@@ -87,10 +87,10 @@
     <string name="onfido_video_capture_button_primary_start">Iniciar grabación</string>
 	<string name="onfido_video_capture_button_primary_finish">Terminar la grabación</string>
     <string name="onfido_video_capture_button_primary_fallback">Siguiente paso</string>
-	<string name="onfido_video_confirmation_error_media_player">Hubo un error con su video. Por favor retomelo.</string>
+	<string name="onfido_video_confirmation_error_media_player">Hubo un error con su video. Por favor, vuelva a grabarlo.</string>
 	<string name="onfido_video_intro_prompt_button_primary_reload_player">Recargar</string>
 	<string name="onfido_video_intro_error_network">Incapaz de cargar debido a una red inestable</string>
-    <string name="onfido_video_intro_error_load_offline">No se ha podido cargar debido a que no esta conectado</string>
+    <string name="onfido_video_intro_error_load_offline">No se ha podido cargar debido a que no está conectado</string>
 
     <!-- Country Suggestion/Selection -->
 	<string name="onfido_country_select_list_header_suggested">País recomendado</string>
@@ -99,7 +99,7 @@
     <string name="onfido_doc_capture_alert_manual_capture_title">Pruebe a hacer la foto de manera manual</string>
 	<string name="onfido_doc_confirmation_alert_blur_title">Se detectó una foto borrosa</string>
 	<string name="onfido_doc_capture_alert_no_barcode_title">No se detectó el código de barras</string>
-    <string name="onfido_doc_capture_alert_no_barcode_detail">Manténganse en un área bien iluminada y acerque el carnet a la cámara</string>
+    <string name="onfido_doc_capture_alert_no_barcode_detail">Manténgase en un área bien iluminada y acerque el carnet a la cámara</string>
 	<string name="onfido_permission_recovery_button_primary">Abrir configuración</string>
 
     <!-- Camera Permissions -->
@@ -156,8 +156,8 @@
 	<string name="onfido_video_intro_button_play_accessibility">Reproducir animación ilustrativa del procedimiento de escaneo</string>
 
     <!-- Document Error -->
-    <string name="onfido_doc_capture_alert_no_mrz_title">Las ultimas dos lineas no son visibles</string>
-    <string name="onfido_doc_capture_alert_no_mrz_detail">Asegúrese que su documento sea completamente visible</string>
+    <string name="onfido_doc_capture_alert_no_mrz_title">Las últimas dos líneas no son visibles</string>
+    <string name="onfido_doc_capture_alert_no_mrz_detail">Asegúrese de que su documento sea completamente visible</string>
 
     <!-- User Consent Screen -->
     <string name="onfido_user_consent_button_primary">Accept</string>
@@ -175,7 +175,7 @@
 	<string name="onfido_doc_confirmation_button_secondary_folded_doc">Volver a tomar la foto</string>
 
     <string name="onfido_generic_uploading">Cargando</string>
-    <string name="onfido_doc_confirmation_alert_crop_detail">Asegúrese que su documento sea completamente visible</string>
+    <string name="onfido_doc_confirmation_alert_crop_detail">Asegúrese de que su documento sea completamente visible</string>
     <string name="onfido_doc_confirmation_alert_crop_title">Se ha detectado una imagen recortada</string>
     <string name="onfido_doc_upload_progress_label">Comprobando calidad de la imagen</string>
 
@@ -278,7 +278,7 @@
     <string name="onfido_doc_capture_frame_accessibility_ic_za_back_manual">Vista desde la cámara. Coloque las páginas exteriores del documento dentro del cuadro y toque el botón del obturador</string>
 	<string name="onfido_doc_capture_header_folded_doc_front">Coloque la cara del documento con fotografía dentro del cuadro</string>
     <string name="onfido_video_capture_prompt_header_restart">Reinicia la grabación</string>
-    <string name="onfido_video_capture_prompt_detail_restart">Para borrar este paso, debe mantener su rostro a la vista durante toda la grabación.</string>
+    <string name="onfido_video_capture_prompt_detail_restart">Para completar este paso, debe mantener su rostro a la vista durante toda la grabación.</string>
     <string name="onfido_video_capture_prompt_button_restart">Reiniciar</string>
 
     <string name="onfido_welcome_list_header">Utilice su dispositivo para:</string>
@@ -287,7 +287,7 @@
     <string name="onfido_welcome_list_item_face_photo">Tome una foto de su cara</string>
     <string name="onfido_welcome_list_item_face_video">Grabe un vídeo de su cara</string>
 
-	<string name="onfido_doc_capture_alert_no_mrz3_title">Las últimas tres lineas no son visibles</string>
+	<string name="onfido_doc_capture_alert_no_mrz3_title">Las últimas tres líneas no son visibles</string>
 
     <!-- NFC -->
 
@@ -548,7 +548,7 @@
 	<string name="onfido_retry_feedback_id_expired_subtitle">Inténtelo de nuevo con un documento de identidad con fotografía válido y asegúrese de que sus datos se vean con claridad</string>
 	<string name="onfido_retry_feedback_id_unaccepted_subtitle">Inténtelo de nuevo con un documento de identidad con fotografía válido y asegúrese de que sus datos se vean con claridad</string>
 	<string name="onfido_retry_feedback_id_generic_subtitle">Inténtelo de nuevo con un documento de identidad con fotografía válido y asegúrese de que sus datos se vean con claridad</string>
-	<string name="onfido_retry_feedback_selfie_generic_subtitle">Inténtelo de nuevo y asegúrese que su cara sea visible y esté bien iluminada</string>
+	<string name="onfido_retry_feedback_selfie_generic_subtitle">Inténtelo de nuevo y asegúrese de que su cara sea visible y esté bien iluminada</string>
 	<string name="onfido_retry_feedback_button_primary">Intentar otra vez</string>
 	<string name="onfido_retry_feedback_custom_title">Su documento ha caducado</string>
 	<string name="onfido_retry_feedback_custom_subtitle">Inténtelo de nuevo con un documento de identidad con fotografía válido y asegúrese de que sus datos se vean con claridad</string>

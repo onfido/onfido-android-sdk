@@ -3,8 +3,8 @@ plugins {
     id 'kotlin-android'
 }
 
-def sdkVersion = '24.1.0'
-def versionCodeNumber = 2410
+def sdkVersion = '24.2.0'
+def versionCodeNumber = 2420
 
 android {
     namespace 'com.onfido.android.app.sample'

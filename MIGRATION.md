@@ -4,6 +4,40 @@ The guides below are provided to ease the transition of existing applications us
 
 If your migration involves upgrading across multiple SDK versions, be sure to read each individual guide in order to account for all relevant breaking changes.
 
+## `24.1.0` -> `24.2.0`
+
+### String Changes
+
+#### Changed
+
+The following string keys have been **changed**:
+
+- `onfido_doc_capture_detail_folded_doc_front` (es)
+
+- `onfido_doc_capture_detail_folded_doc_back` (es)
+
+- `onfido_doc_confirmation_body_folded_doc` (es)
+
+- `onfido_doc_capture_alert_no_mrz_detail` (es)
+
+- `onfido_doc_confirmation_alert_crop_detail` (es)
+
+- `onfido_video_capture_prompt_detail_restart` (es)
+
+- `onfido_retry_feedback_selfie_generic_subtitle` (es)
+
+- `onfido_doc_capture_alert_no_mrz_title` (es)
+
+- `onfido_doc_capture_alert_no_mrz3_title` (es)
+
+- `onfido_doc_capture_prompt_title_id` (es)
+
+- `onfido_video_confirmation_error_media_player` (es)
+
+- `onfido_video_intro_error_load_offline` (es)
+
+- `onfido_doc_capture_alert_no_barcode_detail` (es)
+
 ## `23.12.0` -> `24.0.0`
 
 ### String Changes
